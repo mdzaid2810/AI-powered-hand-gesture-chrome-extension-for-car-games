@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Gesture Browser Game Controller (MVP)
 
 A Chrome/Chromium Manifest V3 extension that tracks one hand in its side panel and sends mapped keyboard events into the active browser tab.
@@ -238,4 +237,3 @@ npm run build
 ⭐ If you find this project interesting, consider giving it a star!
 
 **Built with AI, Computer Vision, and JavaScript.**
->>>>>>> b7818946ef9736e9d3f458c46e7236b5b0fe8269
