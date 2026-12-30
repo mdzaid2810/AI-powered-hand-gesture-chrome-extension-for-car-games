@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Gesture Controller</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">AI POWERED GAMING</div>
+      <h1>Gesture Controller</h1>
+      <p>Control browser games using your hands.</p>
+    </header>
+
+    <section class="camera-wrap">
+      <video id="camera" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <div id="cameraHint">Camera preview</div>
+      <span id="trackingPill">Camera OFF</span>
+    </section>
+
+    <div class="actions">
+      <button id="startBtn" class="primary">Start Controller</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+
+    <section class="panel">
+      <h2>Live Detection</h2>
+      <div class="info">
+        <span>Gesture</span>
+        <strong id="gesture">Waiting...</strong>
+      </div>
+      <div class="info">
+        <span>Controller output</span>
+        <strong id="keys">None</strong>
+      </div>
+      <div class="info">
+        <span>Tracking</span>
+        <strong id="tracking">Inactive</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Calibration</h2>
+      <p>Keep your hand at the natural centre position.</p>
+      <button id="calibrateBtn">Calibrate Hand Position</button>
+      <p id="calibrationStatus">Not calibrated</p>
+    </section>
+
+    <section class="panel">
+      <h2>Game Profile</h2>
+      <select id="profile">
+        <option value="arrows">Racing - Arrow Keys</option>
+        <option value="wasd">WASD Controls</option>
+        <option value="custom">Custom Controls</option>
+      </select>
+
+      <h2>Custom Key Mapping</h2>
+
+      <div class="mapping">
+        <label>Steer Left</label>
+        <select id="leftKey"></select>
+
+        <label>Steer Right</label>
+        <select id="rightKey"></select>
+
+        <label>Accelerate</label>
+        <select id="upKey"></select>
+
+        <label>Brake</label>
+        <select id="downKey"></select>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Gesture Sensitivity</h2>
+      <input id="sensitivity" type="range"
+             min="1" max="10" value="5">
+      <div class="info">
+        <span>Sensitivity</span>
+        <strong id="sensitivityValue">5</strong>
+      </div>
+    </section>
+
+    <p id="message">Start the controller to begin.</p>
+    <footer>Webcam processing happens locally.</footer>
+  </main>
+
+  <script type="module" src="./src/sidepanel.js"></script>
+</body>
+</html>
